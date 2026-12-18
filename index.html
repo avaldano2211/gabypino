@@ -389,7 +389,7 @@ dialog::backdrop{background:#000d}
   <div class="wrap in rv">
     <h2 class="g" data-es="Hablemos" data-en="Let’s talk">Hablemos</h2>
     <p data-es="Para consultas sobre obras, encargos o joyas, escríbeme." data-en="For enquiries about paintings, commissions or jewelry, write to me.">Para consultas sobre obras, encargos o joyas, escríbeme.</p>
-    <a class="mail" href="mailto:gp@gabypino.com">gp@gabypino.com</a>
+    <a class="mail" href="mailto:gaby.pino@me.com">gaby.pino@me.com</a>
     <button class="copy" id="copy" data-es="Copiar correo" data-en="Copy email">Copiar correo</button>
     <p class="bye" data-es="Los veo en mi próxima exposición…" data-en="See you at my next exhibition…">Los veo en mi próxima exposición…</p>
   </div>
@@ -548,7 +548,7 @@ document.addEventListener('click',e=>{
 $('pm').onclick=()=>{shown.pg+=24;gallery()};
 $('jm').onclick=()=>{shown.jg+=15;jewels()};
 $('lang').onclick=()=>setLang(lang==='es'?'en':'es');
-$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('gp@gabypino.com');$('copy').textContent=T[lang].copied}catch(e){}};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('gaby.pino@me.com');$('copy').textContent=T[lang].copied}catch(e){}};
 addEventListener('claude:export',e=>e.detail.setRows('#pg',all.map(o=>({Título:title(o),Colección:o.c,Año:o.y||''}))));
 
 setLang(lang);
